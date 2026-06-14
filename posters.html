@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Театр "Golden Stage" — Афіша</title>
+    <meta name="description" content="Афіша вистав театру у адаптованому вигляді.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:,">
+</head>
+<body class="d-flex flex-column min-vh-100" style="background-color: #dcd7c9; overflow-x: hidden;">
+
+    <header class="navbar navbar-expand-lg py-3 sticky-top border-bottom border-secondary-subtle" style="background-color: #dcd7c9;">
+        <div class="container-fluid px-3 d-flex flex-column gap-2 align-items-center">
+            <div class="d-flex w-100 justify-content-between align-items-center mb-2">
+                <div class="d-flex align-items-center text-dark">
+                    <span class="fs-4 me-1" style="color: #6b1c23;">✳</span>
+                    <span class="fs-4 fw-normal" style="font-family: 'Georgia', serif;">ArtStage</span>
+                </div>
+                <a href="tel:+380487000000" class="text-decoration-none fw-bold px-2 py-1 rounded" style="color: #6b1c23; font-size: 0.95rem; border: 1px solid #6b1c23;"> Каса: +380 48 700 0000</a>
+            </div>
+            <nav class="nav w-100 d-flex justify-content-between gap-1">
+                <a href="index.html" class="btn rounded-pill flex-grow-1 py-2 text-white shadow-sm" style="background-color: #000; font-size: 0.9rem; min-height: 44px;">Головна</a>
+                <a href="schedule.html" class="btn rounded-pill flex-grow-1 py-2 text-white shadow-sm" style="background-color: #000; font-size: 0.9rem; min-height: 44px;">Розклад</a>
+                <a href="posters.html" class="btn rounded-pill flex-grow-1 py-2 fw-bold text-white shadow-sm" style="background-color: #6b1c23; font-size: 0.9rem; min-height: 44px;">Афіша</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container py-4 flex-grow-1 text-white" style="background-color: #6b1c23;">
+        <h1 class="visually-hidden">Афіша театру</h1>
+
+        
+        <div class="d-flex justify-content-center mb-4">
+            <div class="d-flex gap-2 p-2 rounded-4 flex-wrap justify-content-center" style="background-color: #dcd7c9; width: 100%; max-width: 400px;">
+                <a href="#" class="btn btn-sm rounded-pill px-3 py-2 fw-bold text-white" style="background-color: #6b1c23; min-height: 40px;">Усі</a>
+                <a href="#" class="btn btn-sm rounded-pill px-3 py-2 text-white" style="background-color: #000; min-height: 40px;">Драма</a>
+                <a href="#" class="btn btn-sm rounded-pill px-3 py-2 text-white" style="background-color: #000; min-height: 40px;">Комедія</a>
+                <a href="#" class="btn btn-sm rounded-pill px-3 py-2 text-white" style="background-color: #000; min-height: 40px;">Класика</a>
+            </div>
+        </div>
+
+        
+        <div class="row g-4 px-2">
+            
+            
+            <div class="col-12 border-bottom border-secondary pb-4">
+                <div class="d-flex flex-column align-items-center text-center">
+                    <img src="romeo.png" alt="Ромео і Джульєтта" class="mb-3 object-fit-cover rounded-3" style="width: 120px; height: 120px; border: 1px solid #ffffff22;">
+                    <h2 class="fs-5" style="font-family: 'Georgia', serif; font-style: italic;">Ромео і Джульєтта</h2>
+                    <p class="opacity-75 px-2" style="font-size: 0.9rem; max-width: 450px;">
+                        Класична історія кохання двох молодих людей із ворогуючих родин. 
+                        <span class="d-block mt-1 fw-bold text-warning">Тривалість: 2 год</span>
+                    </p>
+                </div>
+            </div>
+
+            
+            <div class="col-12 border-bottom border-secondary pb-4">
+                <div class="d-flex flex-column align-items-center text-center">
+                    <img src="hamlet.png" alt="Гамлет" class="mb-3 object-fit-cover rounded-3" style="width: 120px; height: 120px; border: 1px solid #ffffff22;">
+                    <h2 class="fs-5" style="font-family: 'Georgia', serif; font-style: italic;">Гамлет</h2>
+                    <p class="opacity-75 px-2" style="font-size: 0.9rem; max-width: 450px;">
+                        Відома трагедія про принца Данії, який прагне помститися за смерть свого батька.
+                        <span class="d-block mt-1 fw-bold text-warning">Тривалість: 2.5 год</span>
+                    </p>
+                </div>
+            </div>
+
+            
+            <div class="col-12 pb-2">
+                <div class="d-flex flex-column align-items-center text-center">
+                    <img src="macbeth.png" alt="Макбет" class="mb-3 object-fit-cover rounded-3" style="width: 120px; height: 120px; border: 1px solid #ffffff22;">
+                    <h2 class="fs-5" style="font-family: 'Georgia', serif; font-style: italic;">Макбет</h2>
+                    <p class="opacity-75 px-2" style="font-size: 0.9rem; max-width: 450px;">
+                        Трагічна історія про те, як нестримна жага до влади може повністю змінити людину.
+                        <span class="d-block mt-1 fw-bold text-warning">Тривалість: 2 год</span>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="py-3 text-center text-dark border-top mt-auto" style="background-color: #dcd7c9;">
+        <div class="container px-3">
+            <p class="m-0 opacity-75" style="font-size: 0.85rem;">&copy; 2026 Театр "Golden Stage". м. Одеса</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

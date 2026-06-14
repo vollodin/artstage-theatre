@@ -1,0 +1,126 @@
+:root {
+    --bg-header: #dcd7c9; 
+    --bg-main-maroon: #6b1c23; 
+    --text-light: #ffffff;
+    --text-dark: #000000;
+}
+
+body {
+    background-color: var(--bg-main-maroon);
+    font-family: 'Georgia', serif;
+    color: var(--text-light);
+    margin: 0;
+}
+
+header {
+    background-color: var(--bg-header);
+    border-bottom: 2px solid #54141a;
+}
+
+.nav-btn {
+    background-color: var(--text-dark);
+    color: var(--text-light) !important;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    transition: background-color 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: #333333;
+}
+
+.nav-btn.active {
+    background-color: #54141a;
+}
+
+.logo-icon {
+    color: #6b1c23;
+    font-size: 1.5rem;
+    margin-right: 5px;
+}
+
+.logo-text {
+    color: var(--text-dark);
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.menu-dots {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--text-dark);
+}
+
+.info-box {
+    background-color: var(--bg-main-maroon);
+}
+
+.theater-title {
+    font-size: 2.3rem;
+    font-weight: normal;
+}
+
+.theater-desc {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #f0e6df;
+}
+
+.btn-more {
+    display: inline-block;
+    background-color: #54141a;
+    color: var(--text-light);
+    border: 1px solid #ffffff33;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+
+.btn-more:hover {
+    background-color: var(--text-dark);
+    color: #fff;
+}
+
+.rounded-custom {
+    border-radius: 20px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.rounded-custom:hover {
+    transform: scale(1.05);
+    border-color: #dca15477 !important;
+}
+
+/* Футер */
+footer {
+    background-color: #150305;
+    border-top: 1px solid #54141a;
+    font-size: 0.85rem;
+}
+
+
+@media (min-width: 992px) {
+    .theater-title {
+        font-size: 3rem;
+    }
+    .theater-desc {
+        font-size: 1.2rem;
+    }
+    .hero-image-box img {
+        min-height: 100%; 
+    }
+}
+
+@media (min-width: 1200px) {
+    .info-box {
+        padding: 5rem 6rem !important; 
+    }
+    .theater-title {
+        font-size: 3.5rem;
+    }
+}
